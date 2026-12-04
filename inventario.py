@@ -1,3 +1,9 @@
+# Nombre del estudiante: Yamile Vásquez
+# Grupo: 213022_602
+# Programa: Ingeniería en Inteligencia Artificial y Ciencia de Datos
+#
+# Fase 5 - Evaluación Final POA
+# Problema 3: Control de inventario y reabastecimiento de artículos
 
 inventario = [
     ["A001", "Cuaderno", 3, 10],
